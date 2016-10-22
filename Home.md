@@ -1,6 +1,6 @@
 # Welcome to the dirkwood_dragons wiki!
 
-## Goal for this project:
+## Goals for this project:
 
 ###First goal:
 * One area, and fight one enemy
